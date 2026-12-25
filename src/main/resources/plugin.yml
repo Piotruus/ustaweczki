@@ -1,0 +1,12 @@
+name: Ustawki
+version: '1.0.0'
+main: pl.firestar.ustawki.Ustawki
+api-version: '1.21'
+softdepend: [Multiverse-Core, PlaceholderAPI]
+commands:
+  ustawkiadmin:
+    description: Zarzadzanie ustawkami
+    permission: ustawki.admin
+permissions:
+  ustawki.admin:
+    default: op

@@ -1,0 +1,22 @@
+swiat: world            # swiat z Multiverse, na ktory teleportuje
+srodek-x: 0
+srodek-z: 0
+promien: 2000           # losowanie w kwadracie +- promien od srodka
+czas: 30                # odliczanie w sekundach
+min-graczy: 1
+wysokosc-dodatkowa: 4   # ile blokow nad zaznaczeniem nadal liczy sie jako region
+
+teksty:
+  title: "&c&lUstawka!"
+  subtitle: "&7Teleportacja za: &e%czas%s"
+  bossbar: "&cUstawka! &7(%czas%s)"
+  wejscie:
+    - "&7Wszyscy gracze zostaną teleportowani"
+    - "&7w &fjedno miejsce&7. Ryzykujesz &futratę ekwipunku&7!"
+    - ""
+    - "&eStań w regionie, aby dołączyć!"
+  za-malo: "&cZa mało graczy na ustawkę!"
+  teleport: "&aTeleportowano na ustawkę. Powodzenia!"
+  brak-miejsca: "&cNie znaleziono bezpiecznego miejsca, spróbujemy za chwilę."
+
+regiony: {}
